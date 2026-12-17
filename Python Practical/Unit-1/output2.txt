@@ -1,0 +1,36 @@
+
+Enter details for Student 1
+Enter Roll Number: Enter Name: Enter marks for Subject 1: Enter marks for Subject 2: Enter marks for Subject 3: Enter marks for Subject 4: 
+Enter details for Student 2
+Enter Roll Number: Enter Name: Enter marks for Subject 1: Enter marks for Subject 2: Enter marks for Subject 3: Enter marks for Subject 4: 
+========== STUDENT REPORT ==========
+
+Roll Number: 101
+Name: piyush
+Marks: (67.0, 68.0, 68.0, 97.0)
+Total Marks: 300.0
+Percentage: 75.0 %
+Grade: B
+
+Roll Number: 102
+Name: om
+Marks: (89.0, 68.0, 98.0, 87.0)
+Total Marks: 342.0
+Percentage: 85.5 %
+Grade: A
+
+========== PERFORMANCE ==========
+Topper: ('om', 85.5)
+Lowest Scorer: ('piyush', 75.0)
+
+========== SUBJECT AVERAGES ==========
+Subject 1 Average: 78.0
+Subject 2 Average: 68.0
+Subject 3 Average: 83.0
+Subject 4 Average: 92.0
+
+Students Passing All Subjects: 2
+
+========== STUDENT RANKING ==========
+1 om - 85.5 %
+2 piyush - 75.0 %
