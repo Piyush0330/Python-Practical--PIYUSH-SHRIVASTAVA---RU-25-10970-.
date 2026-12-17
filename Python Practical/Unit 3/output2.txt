@@ -1,0 +1,21 @@
+Enter number of employees: 
+1. Full Time
+2. Part Time
+3. Intern
+Enter employee type: Enter ID: Enter Name: Enter Department: Base Salary: HRA: DA: Bonus: 
+1. Full Time
+2. Part Time
+3. Intern
+Enter employee type: Enter ID: Enter Name: Enter Department: Fixed Stipend: Attendance Percentage: 
+--- MONTHLY PAYROLL REPORT ---
+ID: 101
+Name: piyush
+Department: cse
+Salary: 1032142.0
+------------------
+ID: 102
+Name: om
+Department: aiml
+Salary: 15000.0
+------------------
+Total Monthly Expenditure: 1047142.0

@@ -1,0 +1,44 @@
+
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: Enter number of terms: 0 1 1 2 3 
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: Enter number: Factorial: 6
+
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: Enter numbers: Sum: 5
+
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: Enter sorted numbers: Enter search value: Index: -1
+
+1. Fibonacci
+2. Factorial
+3. Recursive List Sum
+4. Binary Search
+5. Function Arguments
+6. Data Pipeline
+7. Exit
+Enter choice: 

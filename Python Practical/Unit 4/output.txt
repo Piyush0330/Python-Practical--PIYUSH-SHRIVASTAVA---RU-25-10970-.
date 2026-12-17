@@ -1,0 +1,17 @@
+
+--- LOG ANALYSIS ---
+Total Lines: 20
+Total Words: 116
+Total Characters: 925
+INFO : 18
+WARNING : 1
+ERROR : 1
+
+Top 5 Frequent Words:
+info : 18
+user : 16
+request : 16
+processed : 15
+server : 1
+
+Files created successfully!
